@@ -1,0 +1,28 @@
+:root {
+  --fire-orange: #FF6B35;
+  --tomato-red: #D32F2F;
+  --dough-cream: #FFF8F0;
+  --basil-green: #4CAF50;
+  --charred-wood: #2C1810;
+  --warm-gold: #FFB347;
+  --soft-shadow: 0 8px 32px rgba(44, 24, 16, 0.12);
+  --oven-glow: 0 0 60px rgba(255, 107, 53, 0.3);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--dough-cream);
+  color: var(--charred-wood);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Baloo 2', cursive;
+}
